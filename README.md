@@ -7,7 +7,6 @@ End-to-end data cleaning, feature engineering, and sales performance analysis us
 - `data/BK_Sales.csv.xlsx` — Raw sales dataset (`113,036` rows across 18 columns).
 - `data/BK_Sales cleaned.xlsx` — Deduplicated dataset (`112,036` rows) with calculated `Gross Revenue`, `Discount`, and `Discount Pct` fields plus `Products` and `Locations` reference sheets.
 - `notebooks/BK_Sales.ipynb` — Python script for duplicate removal, date/categorical formatting, revenue/discount calculations, and dimension table creation.
-- `images/bike_sales_insights_summary.png` — Summary visual of net revenue by category, country, and year.
 
 ## Key Business Insights (2011–2016)
 
