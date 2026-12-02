@@ -12,8 +12,6 @@ End-to-end data cleaning, feature engineering, and sales performance analysis us
 
 Across **January 1, 2011 – July 31, 2016**, the cleaned dataset (`112,036` records) covers **1,333,705 units sold**, **$94,688,588.00 in gross revenue**, **$84,826,772.00 in net revenue** (mean: **$757.14**, median: **$226.00**), **$9,861,816.00 in discounts** (**10.41%** of gross revenue), and **$32,046,239.00 in profit** (**37.78%** net profit margin).
 
-![Bike Sales Insights Summary](images/bike_sales_insights_summary.png)
-
 - **Category Performance:**
   - **Bikes** lead net revenue at **$61,434,484.00** (**72.42%**) and profit at **$20,399,726.00** (**33.21%** margin; **36,201 units**), led by **Road Bikes** (**$33,150,708.00**) and **Mountain Bikes** (**$21,020,794.00**).
   - **Accessories** lead unit volume (**1,042,791 units**) and margin (**58.63%**; **$8,807,194.00** profit on **$15,022,766.00** net revenue), led by **Helmets** (**$5,738,482.00**) and **Tires and Tubes** (**$4,598,124.00**).
